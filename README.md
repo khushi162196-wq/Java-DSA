@@ -60,6 +60,7 @@
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/khushi162196-wq/Java-DSA/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/khushi162196-wq/Java-DSA/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3620-network-recovery-pathways](https://github.com/khushi162196-wq/Java-DSA/tree/master/3620-network-recovery-pathways) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/khushi162196-wq/Java-DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -125,6 +126,7 @@
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/khushi162196-wq/Java-DSA/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/khushi162196-wq/Java-DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3620-network-recovery-pathways](https://github.com/khushi162196-wq/Java-DSA/tree/master/3620-network-recovery-pathways) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/khushi162196-wq/Java-DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Shortest Path
 |  |
 | ------- |
@@ -303,6 +305,7 @@
 | [1331-rank-transform-of-an-array](https://github.com/khushi162196-wq/Java-DSA/tree/master/1331-rank-transform-of-an-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/khushi162196-wq/Java-DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/khushi162196-wq/Java-DSA/tree/master/3534-path-existence-queries-in-a-graph-ii) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/khushi162196-wq/Java-DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Quickselect
 |  |
 | ------- |
@@ -435,6 +438,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/khushi162196-wq/Java-DSA/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/khushi162196-wq/Java-DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/khushi162196-wq/Java-DSA/tree/master/3534-path-existence-queries-in-a-graph-ii) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/khushi162196-wq/Java-DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Binary Indexed Tree
 |  |
 | ------- |
