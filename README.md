@@ -104,6 +104,7 @@
 | [0207-course-schedule](https://github.com/khushi162196-wq/Java-DSA/tree/master/0207-course-schedule) |
 | [0310-minimum-height-trees](https://github.com/khushi162196-wq/Java-DSA/tree/master/0310-minimum-height-trees) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/khushi162196-wq/Java-DSA/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [2076-process-restricted-friend-requests](https://github.com/khushi162196-wq/Java-DSA/tree/master/2076-process-restricted-friend-requests) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/khushi162196-wq/Java-DSA/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/khushi162196-wq/Java-DSA/tree/master/2685-count-the-number-of-complete-components) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/khushi162196-wq/Java-DSA/tree/master/3532-path-existence-queries-in-a-graph-i) |
@@ -182,6 +183,7 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/khushi162196-wq/Java-DSA/tree/master/0200-number-of-islands) |
+| [2076-process-restricted-friend-requests](https://github.com/khushi162196-wq/Java-DSA/tree/master/2076-process-restricted-friend-requests) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/khushi162196-wq/Java-DSA/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/khushi162196-wq/Java-DSA/tree/master/2685-count-the-number-of-complete-components) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/khushi162196-wq/Java-DSA/tree/master/3532-path-existence-queries-in-a-graph-i) |
